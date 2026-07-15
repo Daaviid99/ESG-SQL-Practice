@@ -2,7 +2,7 @@
 El ERP de la planta de Lyon tiene un problema crónico: a veces el
 equipo de compras introduce dos o tres veces la misma factura de 
 electricidad con IDs diferentes, o introduce correcciones de consumo
-en fechas_pisadas. Si cargamos esto directo a Power BI, inflamos la
+en fechas_pisad  as. Si cargamos esto directo a Power BI, inflamos la
 huella de carbono de la empresa de cara a la auditoría CSRD
 */
 
